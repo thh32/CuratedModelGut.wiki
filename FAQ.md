@@ -35,7 +35,7 @@ A: Yes, we calculate the samples timepoint based on including the stabilisation 
 A: If the sample comes from multiple donations from a single donor, or multiple donors samples combined, both count as pooled for the purposes of this project due to the variability of the microbiota within a patient, and the commonly lacking timescale information on these donations.
 
 
-**I have biosample IDs / experiment accessions, do I need to get the run accession for the samples? **
+**Q: I have biosample IDs / experiment accessions, do I need to get the run accession for the samples?**
 
-Yes, we need the data to be standardised, but to help we have created a website which converts the accessions for you to make it easier; https://thh32.github.io/Experiment-to-Run/
+A: Yes, we need the data to be standardised, but to help we have created a website which converts the accessions for you to make it easier; https://thh32.github.io/Experiment-to-Run/
 
