@@ -13,30 +13,37 @@ The columns ‘Metagenomics’, ‘Proteomics’,’Metabolomics’, and ‘Tran
 
 Once you have assigned a study to yourself you can begin curating the metadata.
 
+[Download Excel file](https://drive.google.com/uc?export=download&id=FILE_ID)
 
 ### Step 2: Curation of the metadata
-Copy the ‘[TEMPLATE-sample_metadata.xlsx](https://drive.google.com/open?id=17DSQnWS559pUiNKW-QKPvzj7NfExFW8N&usp=drive_copy)’ file into the folder called “Curated_Studies” and rename it with the naming style described below. Note: Please make sure you copy the template and dont move it, as then others can not find it.
-Studies are named according to the following style: the last name of the first author of the work, the first author's first name initial (capitalised), an underscore, and then the year of the work
-Example: For the study below the metadata file would be called ‘ColosimoR_2024.xlsx’’ because the first authors name is Raffaele Colosimo so ColosimoR, then underscore, and finally it was published in 2024. If there is already a study with the same name (i.e. the author published two papers in the same year) then add a letter to the end of the name, such as ColosimoR_2024a.
+Download the ‘[sample_metadata.xlsx](https://drive.google.com/uc?export=download&id=17DSQnWS559pUiNKW-QKPvzj7NfExFW8N)’ file and rename it with the naming style described below. 
+
+### Naming of files
+Studies are named according to the following style: the last name of the first author of the work, the first author's first name initial (capitalised), an underscore, and then the year of the work.
+
+_**Example:** For the study below the metadata file would be called ‘ColosimoR_2024.xlsx’’ because the first authors name is Raffaele Colosimo so ColosimoR, then underscore, and finally it was published in 2024. If there is already a study with the same name (i.e. the author published two papers in the same year) then add a letter to the end of the name, such as ColosimoR_2024a._
 
 
-Identify what types of data should be available for the study by searching for it in the following excel: https://docs.google.com/spreadsheets/d/1GKaAtc2EK-ZkiBlmvEyeHKAGxrGZYo6863mD3sG0AQw/edit?usp=drive_link 
-Now you know which data should be available, look through the paper to identify where the data is, and what metadata is available. Use this information to fill in the study specific metadata sheet. 
-Take detailed notes when you encounter a confusion  or when uncertainty arises during the metadata cleaning, as this will help guide the group discussion. You can collect these notes and discussion points in a separate file.
+Identify what types of data should be available for the study by searching for it in the [List_of_papers_for_curation](https://docs.google.com/spreadsheets/u/0/d/1O-vL8cEWG7wqczvfSu_TvxphKw3ofBj88CxGM10-hhc/edit)
+Now you know which data should be available, look through the paper to identify where the data is, and what metadata is available. Use this information to fill in the study specific metadata sheet. The excel has been designed to use dropdown menus for many options, please use these as these are the validated options for the standardisation process.
+
+_**Tip:** Take notes when you encounter when uncertainty arises during the metadata cleaning, then create an issue on the GitHub so we can discuss and add the resolved decision to the FAQ for future contributors._
 
 ### Step 3: Confirming curation
 Now you have curated the paper, open the  “[List_of_papers_for_curation](https://docs.google.com/spreadsheets/u/0/d/1O-vL8cEWG7wqczvfSu_TvxphKw3ofBj88CxGM10-hhc/edit)” file and in the ‘Status of curation’ column, change the drop down option from ‘Under curation’ to ‘Primary curation complete’.
-Once completed, move onto the next paper. Note: Each study's metadata should be stored in a separate metadata sheet.
+
+_**Note:** Each study's metadata should be stored in a separate metadata sheet._
 
 ### Step 4: Secondary curation
 Once a study was been curated, a second researcher needs to validate the curation, confirming they agree with the data. To do this, go to the “[List_of_papers_for_curation](https://docs.google.com/spreadsheets/u/0/d/1O-vL8cEWG7wqczvfSu_TvxphKw3ofBj88CxGM10-hhc/edit)” file and find a study you would like to validate. Then look under the ‘Secondary data curator’ column and if it is empty, add your name. 
 Go to the ‘Curated_Studies’ folder and search for the study metadata file. 
-Look over, but do not edit, the study file and assess if all fields are filled in correctly, checking against the original paper when needed.
+In the file add a new sheet called 'Reviewer II' and make a list of your proposed edits here. , but do not edit, the study file and assess if all fields are filled in correctly, checking against the original paper when needed.
 If you notice issues, write them in the ‘Comments’ column in the “[List_of_papers_for_curation](https://docs.google.com/spreadsheets/u/0/d/1O-vL8cEWG7wqczvfSu_TvxphKw3ofBj88CxGM10-hhc/edit)” file.
 In the next meeting we can discuss the comments, and once a consensus is made, change the ‘Status of curation’ columns drop down option to ‘Secondary curation complete’.
 
 
-If you have noticed an issue with a paper, please note it under ‘Notes for further discussion’ and it will be discussed in the next monthly meeting. Once a decision is made it will be put under ‘Lessons learnt from experience’.
+## Continued development
+If you have noticed an issue with a paper, please create an issue and we will go over all outstanding issues in the next monthly meeting. Once a decision is made it will be put under ‘Lessons learnt from experience’ or the FAQ.
 
 
 ### Lessons learnt from experience:
