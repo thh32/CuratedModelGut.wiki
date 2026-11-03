@@ -45,7 +45,8 @@ Remember to write the name of the study name given for the curation file in the 
 
 
 
-##FAQ
+## FAQ
+
 **The study has a range of values for pH, what do I add into the list?**
 Provide the mean value of the range.
 
