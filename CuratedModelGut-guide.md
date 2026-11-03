@@ -13,7 +13,6 @@ The columns ‘Metagenomics’, ‘Proteomics’,’Metabolomics’, and ‘Tran
 
 Once you have assigned a study to yourself you can begin curating the metadata.
 
-[Download Excel file](https://drive.google.com/uc?export=download&id=FILE_ID)
 
 ### Step 2: Curation of the metadata
 Download the ‘[sample_metadata.xlsx](https://drive.google.com/uc?export=download&id=17DSQnWS559pUiNKW-QKPvzj7NfExFW8N)’ file and rename it with the naming style described below. 
