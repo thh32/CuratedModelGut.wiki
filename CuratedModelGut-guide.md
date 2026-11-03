@@ -18,7 +18,7 @@ Studies are named according to the following style: the last name of the first a
 
 _**Example:** For the study below the metadata file would be called ‘ColosimoR_2024.xlsx’’ because the first authors name is Raffaele Colosimo so ColosimoR, then underscore, and finally it was published in 2024. If there is already a study with the same name (i.e. the author published two papers in the same year) then add a letter to the end of the name, such as ColosimoR_2024a._
 
-
+### Which data does a study have?
 Identify what types of data should be available for the study by searching for it in the [List_of_papers_for_curation](https://docs.google.com/spreadsheets/u/0/d/1O-vL8cEWG7wqczvfSu_TvxphKw3ofBj88CxGM10-hhc/edit)
 Now you know which data should be available, look through the paper to identify where the data is, and what metadata is available. Use this information to fill in the study specific metadata sheet. The excel has been designed to use dropdown menus for many options, please use these as these are the validated options for the standardisation process.
 
