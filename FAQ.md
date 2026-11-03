@@ -1,4 +1,3 @@
-## FAQ
 
 **Q: The study has a range of values for pH, what do I add into the list?**
 
